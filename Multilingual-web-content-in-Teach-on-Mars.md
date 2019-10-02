@@ -49,11 +49,14 @@ This is not the ideal solution though. There is a better way using the training 
 When downloading the training course, the learner can choose the language in which he wishes to view the content. This choice is stored in the application and can be retrieved from the web activity like this:
 
 ```javascript
-var selectedLanguage = ToM.env.get("CONTENT_LANGUAGE"); // If you are using the ToM JS Lib
+// If you are using the ToM JS Lib
+var selectedLanguage = ToM.env.get("CONTENT_LANGUAGE"); 
 
-var selectedLanguage = API.LMSGetValue("cmi.student_preference.language"); // If you are using SCORM 1.2
+// If you are using SCORM 1.2
+var selectedLanguage = API.LMSGetValue("cmi.student_preference.language"); 
 
-var selectedLanguage = API.GetValue("cmi.learner_preference.language"); // If you are using SCORM 2004
+// If you are using SCORM 2004
+var selectedLanguage = API.GetValue("cmi.learner_preference.language"); 
 
 ```
 
