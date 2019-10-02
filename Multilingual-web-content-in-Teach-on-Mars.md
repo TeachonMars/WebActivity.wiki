@@ -1,0 +1,43 @@
+In this tutorial, we will go step by step through how you can create your Multilingual web content before integrating it in your Teach on Mars app. 
+
+## First: why ?
+
+![](https://media.giphy.com/media/1M9fmo1WAFVK0/giphy.gif)
+
+In order to save some weight, the files of web activities are shared between all translations. This allows you, for instance, to have the video file accessible in all translations of the web activity, instead of putting the same video in each translation.
+
+There are various cases that you may run into:
+* You are hiring a developper to create a brand new content
+* You already have a web content, and its translations are other versions web content
+
+## Creating a new web content
+
+If you're creating a new web content from scratch, you have the opportunity to optimize the weight of your content by avoiding the duplication of media in it.
+
+The main thing you need to know is _how to detect or select the right language for the learner_. There are two ways to do that.
+
+### Start with a language selector
+
+You can 
+
+
+### Use the training course language
+
+When downloading the training course, the learner can choose the language in which he wishes to view the content. This choice is stored in the application and can be retrieved from the web activity like this:
+
+`
+var selectedLanguage = ToM.env.get("CONTENT_LANGUAGE"); // If you are using the ToM JS Lib
+
+or
+
+var selectedLanguage = API.LMSGetValue("cmi.student_preference.language"); // If you are using SCORM 1.2
+
+or
+
+var selectedLanguage = API.GetValue("cmi.learner_preference.language"); // If you are using SCORM 2004
+
+`
+
+
+## Integrating an existing
+

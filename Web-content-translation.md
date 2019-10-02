@@ -1,1 +1,0 @@
-In this tutorial we will go step by step through how you can translate your web content before integrating it in your Teach on Mars app.
