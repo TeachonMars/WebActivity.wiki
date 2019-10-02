@@ -1,4 +1,4 @@
-In this tutorial, we will go step by step through how you can create your Multilingual web content before integrating it in your Teach on Mars app. 
+In this tutorial, we will see how you can create your **multilingual web content** before integrating it in your Teach on Mars app. 
 
 ## First: why ?
 
@@ -18,25 +18,43 @@ The main thing you need to know is _how to detect or select the right language f
 
 ### Start with a language selector
 
-You can 
+You can create a launch page that allows the learner to select a language among those available in the content. This choice can be stored in the _suspendData_ and fetched the next time the learner launches the content.
+
+```javascript
+// If you are using the ToM JS Lib
+ToM.env.set("suspendData", JSON.stringify({"lang": learnerLanguage})); 
+
+var suspendData = ToM.env.get("suspendData");
+if (suspendData && suspendData.lang) {
+    var selectedLanguage = suspendData.lang;
+}
+
+// If you are using SCORM 1.2 or SCORM 2004
+API.LMSGetValue("cmi.suspend_data", JSON.stringify({"lang": learnerLanguage})); 
+
+var suspendData = API.LMSGetValue("cmi.suspend_data");
+if (suspendData) {
+    var selectedLanguage = suspendData.lang;
+} // If you are using SCORM 1.2 or SCORM 2004
+
+
+```
+
+This is not the ideal solution though. There is a better way using the training course language.
 
 
 ### Use the training course language
 
 When downloading the training course, the learner can choose the language in which he wishes to view the content. This choice is stored in the application and can be retrieved from the web activity like this:
 
-`
+```javascript
 var selectedLanguage = ToM.env.get("CONTENT_LANGUAGE"); // If you are using the ToM JS Lib
-
-or
 
 var selectedLanguage = API.LMSGetValue("cmi.student_preference.language"); // If you are using SCORM 1.2
 
-or
-
 var selectedLanguage = API.GetValue("cmi.learner_preference.language"); // If you are using SCORM 2004
 
-`
+```
 
 
 ## Integrating an existing
