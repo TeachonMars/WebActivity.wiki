@@ -58,5 +58,7 @@ var selectedLanguage = API.GetValue("cmi.learner_preference.language"); // If yo
 ```
 
 
-## Integrating an existing
+## Integrating an existing content
+
+If you already have a web content but its translations are other versions of this web content, you cannot upload these translations in one web activity straight away. But there's a way to create a new package that will redirect the learner to the right translation without him noticing.
 
