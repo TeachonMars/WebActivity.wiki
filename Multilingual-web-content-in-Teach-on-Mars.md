@@ -25,7 +25,8 @@ You can create a launch page that allows the learner to select a language among 
 ToM.env.set("suspendData", JSON.stringify({"lang": learnerLanguage})); 
 
 var suspendData = ToM.env.get("suspendData");
-if (suspendData && suspendData.lang) {
+if (suspendData) {
+    suspendData = JSON.parse(suspendData);
     var selectedLanguage = suspendData.lang;
 }
 
@@ -34,9 +35,9 @@ API.LMSGetValue("cmi.suspend_data", JSON.stringify({"lang": learnerLanguage}));
 
 var suspendData = API.LMSGetValue("cmi.suspend_data");
 if (suspendData) {
+    suspendData = JSON.parse(suspendData);
     var selectedLanguage = suspendData.lang;
-} // If you are using SCORM 1.2 or SCORM 2004
-
+} 
 
 ```
 
