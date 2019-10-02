@@ -75,7 +75,7 @@ _Be careful to use the right language code_
 1. In a new folder _MyContent_, create 2 folders _en_ and _fr_
 2. Put the english web content in the _en_ folder
 3. Put the french web content in the _fr_ folder
-4. Download the <a href="https://raw.githubusercontent.com/TeachonMars/WebActivity/master/examples/multi-lang/index.html" target="_blank">index.html file</a> from the example in the GitHub repository
+4. Download the [index.html](https://raw.githubusercontent.com/TeachonMars/WebActivity/master/examples/multi-lang/index.html) file (Right click + Download as) from the example in the GitHub repository
 5. Put the index.html file in the _MyContent_ folder
 6. Create a ZIP archive with the files and folders in _MyContent_
 7. You're all set! You can upload your content to your Mission Center.
