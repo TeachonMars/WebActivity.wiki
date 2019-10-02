@@ -62,3 +62,20 @@ var selectedLanguage = API.GetValue("cmi.learner_preference.language"); // If yo
 
 If you already have a web content but its translations are other versions of this web content, you cannot upload these translations in one web activity straight away. But there's a way to create a new package that will redirect the learner to the right translation without him noticing.
 
+The idea is to put all translations in separated folders and add an index.html file that will redirect the learner to the right translation according to the language he has chosen when downloading the training course.
+
+**To create this package, follow these steps:**
+
+Let's say you have 2 web contents:
+* One in English (language code: en)
+* One in French (language code: fr) which is the translation of the english content
+
+1. In a new folder _MyContent_, create 2 folders _en_ and _fr_
+2. Put the english web content in the _en_ folder
+3. Put the french web content in the _fr_ folder
+4. Download the [index.html file](https://raw.githubusercontent.com/TeachonMars/WebActivity/master/examples/multi-lang/index.html)
+5. Put the index.html file in the _MyContent_ folder
+6. Create a ZIP archive with the files and folders in _MyContent_
+7. You're all set! You can upload your content to your Mission Center.
+
+
