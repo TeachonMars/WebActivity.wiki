@@ -70,6 +70,8 @@ Let's say you have 2 web contents:
 * One in English (language code: en)
 * One in French (language code: fr) which is the translation of the english content
 
+_Be careful to use the right language code_
+
 1. In a new folder _MyContent_, create 2 folders _en_ and _fr_
 2. Put the english web content in the _en_ folder
 3. Put the french web content in the _fr_ folder
