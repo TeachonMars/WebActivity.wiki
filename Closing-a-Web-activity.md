@@ -1,4 +1,4 @@
-Let's focus here on the way a learner will get out of web activity. The web activity is displayed in a **web view on mobile **and in an **iframe on the webapp**. The behavior will be different on each device type but will also depend on the content itself. So let's go through all cases.
+Let's focus here on the way a learner will get out of web activity. The web activity is displayed in a **web view on mobile** and in an **iframe on the webapp**. The behavior will be different on each device type but will also depend on the content itself. So let's go through all cases.
 
 ## On mobile
 Here we need to consider two cases:
@@ -13,5 +13,8 @@ When the user hits this control the SCORM function _Terminate()_ should be calle
 
 ### Using TOM JS Library
 
+If the content uses the TOM JS Library (TJL), the JS function to use to close it is _ToM.utils.close()_. The Mission Center will actually try to detect if this function is called in the content. If so, the content will be displayed full screen (with no navigation bar). Otherwise, the navigation bar will be displayed, which allow the user to close the content.
 
+## On the webapp
 
+On the webapp, whether the content has its own way of getting out or not, the webapp provides a way of getting out of the web activity.
