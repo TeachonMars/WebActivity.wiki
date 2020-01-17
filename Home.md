@@ -2,7 +2,7 @@ Welcome to the WebActivity wiki!
 
 Here are some articles to help you design and develop your content for the Teach on Mars platform.
 
-# 1. Conception
+# 1. Design
 ## Choose the right technology
 Read more about What technology should I use to create a Web activity?
 
