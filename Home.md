@@ -19,7 +19,6 @@ _Read more about How to record data for the next launch in a Teach on Mars web c
 
 ## Content design
 * Think responsive. 
-
 _Read more about How to design a web content for multiple screen sizes?_
 * Design the navigation. _Read more about [Closing a web activity](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity)_
 
@@ -30,6 +29,9 @@ _Read more about How to design a web content for multiple screen sizes?_
 * Read the Web activity [golden rules](https://support.teachonmars.com/hc/article_attachments/360037576391/ToM-Memo-reglesdor-SCORM_-_EN.pdf)
 * Visit our Github repository _(Obviously, you've already found it!)_
 
-
+## Apply
+* How to use the simulator
+* how to handle tracking properly
+* How to test during the development phase
 
 # 3. Validation
