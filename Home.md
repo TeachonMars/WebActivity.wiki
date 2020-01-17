@@ -1,11 +1,19 @@
 Here are some articles to help you design and develop your content for the Teach on Mars platform.
 
 # 1. Design
-## Choose the right technology
-Read more about What technology should I use to create a Web activity?
+What is important to consider before creating the content.
+
+## Documentation
+Useful links and guides
+
+* Visit the Teach on Mars [Help Center about web activity](https://support.teachonmars.com/hc/en-us/articles/360000266306-How-to-integrate-a-web-activity-)
+* Read the Web activity [development documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf)
+* Read the Web activity [golden rules](https://support.teachonmars.com/hc/article_attachments/360037576391/ToM-Memo-reglesdor-SCORM_-_EN.pdf)
+* Visit our Github repository _(Obviously, you've already found it!)_
+* Register to the Teach on Mars integration community
 
 ## Questions to the client
-What is important to know before I start developing the content?
+What is important to know before I start developing the content.
 * [Does the content need to be translated?](https://github.com/TeachonMars/WebActivity/wiki/Multilingual-web-content-in-Teach-on-Mars)
 * Are there videos in the content?
 * What data need to be tracked?
@@ -17,13 +25,8 @@ Think ahead about your content before you start developing
 * [Design the navigation](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity)
 
 # 2. Development
-## Documentation
-Useful links and guides
-* Visit the Teach on Mars [Help Center about web activity](https://support.teachonmars.com/hc/en-us/articles/360000266306-How-to-integrate-a-web-activity-)
-* Read the Web activity [development documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf)
-* Read the Web activity [golden rules](https://support.teachonmars.com/hc/article_attachments/360037576391/ToM-Memo-reglesdor-SCORM_-_EN.pdf)
-* Visit our Github repository _(Obviously, you've already found it!)_
-* Register to the Teach on Mars integration community
+## Choose the right technology
+Read more about What technology should I use to create a Web activity?
 
 ## Apply
 Actually start developing
@@ -33,3 +36,6 @@ Actually start developing
 
 # 3. Validation
 Making sure the content works well
+
+* Test the content interface
+* Test the data tracking
