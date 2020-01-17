@@ -25,6 +25,7 @@ Useful links and guides
 * Read the Web activity [development documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf)
 * Read the Web activity [golden rules](https://support.teachonmars.com/hc/article_attachments/360037576391/ToM-Memo-reglesdor-SCORM_-_EN.pdf)
 * Visit our Github repository _(Obviously, you've already found it!)_
+* Register to the Teach on Mars integration community
 
 ## Apply
 Actually start developing
