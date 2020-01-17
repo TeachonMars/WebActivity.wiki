@@ -14,19 +14,23 @@ What is important to know before I start developing the content?
 * Does the state of the content should be recovered at the next launch?
 
 ## Content design
+Think ahead about your content before you start developing
 * Think responsive. 
 * [Design the navigation](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity)
 
 # 2. Development
 ## Documentation
+Useful links and guides
 * Visit the Teach on Mars [Help Center about web activity](https://support.teachonmars.com/hc/en-us/articles/360000266306-How-to-integrate-a-web-activity-)
 * Read the Web activity [development documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf)
 * Read the Web activity [golden rules](https://support.teachonmars.com/hc/article_attachments/360037576391/ToM-Memo-reglesdor-SCORM_-_EN.pdf)
 * Visit our Github repository _(Obviously, you've already found it!)_
 
 ## Apply
+Actually start developing
 * How to use the simulator
 * how to handle tracking properly
 * How to test during the development phase
 
 # 3. Validation
+Making sure the content works well
