@@ -1,10 +1,19 @@
 The goal of the community is to create a place where developers and integrators who work with Teach on Mars technologies can share their experience and knowledge. This is also a place where they can get updates, tutorials and tips about Teach on Mars technology.
 
-### Community goals
-* 
+## About the community
+The Teach on Mars Integration community is a slack workspace where Teach on Mars partners can communicate.
+### What the community is for
+* get help and tips from other partners who might have been through the same issues
+* get updates on the last features of the Teach on Mars technology
 
-### Good practices
-When you join the commu
+### What the community is not
+* a place to get support from the Teach on Mars team (no SLA, no direct messages with the Teach on Mars team)
+* a place to talk about client-specific matters
 
-### How to join
-This community is a Slack team that you can join by clicking here.
+## Good practices
+### Presentations
+When you join the community, please take a few minutes to introduction yourself in the _#presentations_ channel. You don't have to tell everything about your company if you don't want to, but rather how you are related to the Teach on Mars technology and what you are mostly working on.
+It will help the administrators invite you to themed channels like _#web-activities_ or _#ws-api_.
+
+## How to join
+You can join the community by clicking **[here]**.(https://join.slack.com/t/teachonmars/shared_invite/enQtOTEzMzEzMDYwNjg4LTUyOTllMjI2MTAxYWY2ZjJkOGY3Y2JlMTZjZTEyYTg2Y2Y1MGY1YzcxNGU0ODljMzlkYzc4NGRhZmM2YjAzMzk). 
