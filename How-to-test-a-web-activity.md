@@ -33,8 +33,19 @@ Now that the content looks good and supposedly sends the right data, let's test 
 In order to smooth the iterative process of publishing a new version of the content and checking it in the app, you can ask your client for a Mission Center access. Don't worry, it is possible to have a restricted access and that's what we will see in this section.
 
 ## Required Mission Center access to test web content
+Teach on Mars clients will be able to give you access to their Mission Center without having to worry about mistakes your might do. Here's how your admin account should be configured:
+_Access to the app_
+* One learner account
+* Should be content reviewer
+_Access to the catalog_
+* One category dedicated to the partner
+_Roles_
+* Can manage the catalog (both training courses and categories)
+* Can create training courses
+* Can publish training courses
+* Can create content
 
 ## Test the content UI
-
+Before testing the content in the app, you need to create a training course and add a web activity. If you've never done this, feel free to read the following article in our [Help Center](https://support.teachonmars.com/hc/en-us/articles/360000266306-How-to-integrate-a-web-activity-).
 
 ## Test the data tracking
