@@ -23,6 +23,7 @@ What is important to know before I start developing the content.
 Think ahead about your content before you start developing
 * Think responsive. 
 * [Design the navigation](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity)
+* Think about offline usage
 
 # 2. Development
 ## Choose the right technology
