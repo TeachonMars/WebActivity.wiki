@@ -16,7 +16,7 @@ When you join the community, please take a few minutes to introduction yourself 
 It will help the administrators invite you to themed channels like _#web-activities_ or _#ws-api_.
 
 ### No client talk
-Even though every matter you run into is logically related to a client project, 
+Even though every matter you run into is logically related to a client project, the community chat is not the place to discuss client topics.
 
 ## How to join
 You can join the community by clicking **[here]**.(https://join.slack.com/t/teachonmars/shared_invite/enQtOTEzMzEzMDYwNjg4LTUyOTllMjI2MTAxYWY2ZjJkOGY3Y2JlMTZjZTEyYTg2Y2Y1MGY1YzcxNGU0ODljMzlkYzc4NGRhZmM2YjAzMzk). 
