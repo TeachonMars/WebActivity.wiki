@@ -29,6 +29,7 @@ If you need to simulate the variable _CONTENT_LANGUAGE_, the best way to do so i
 Now that the content looks good and supposedly sends the right data, let's test it in a real environment. You will want to test the content directly in the client's environment. It allows you to view the content in the final context, then you may check things related to the client's configuration like:
 * Colors matching between the content and the application
 * The multilingual part with the right language list and codes.
+
 In order to smooth the iterative process of publishing a new version of the content and checking it in the app, you can ask your client for a Mission Center access. Don't worry, it is possible to have a restricted access and that's what we will see in this section.
 
 ## Required Mission Center access to test web content
