@@ -4,7 +4,7 @@ The goal of this article is to give you best practices to test your content duri
 # During the development phase
 During the development phase, as a developer, you need to quickly view the result of the code you are writing.
 
-## Test the UI
+## Test the content UI
 There you need to make sur that the content is displayed perfectly on any screen that it might be used on.
 In the first steps of the development, a simple desktop browser might do the trick, but quickly you will need to check alignments, margin and everything else on mobile phone screens and desktop. At this point you might prefer to view the content directly from a local development URL.
 
@@ -14,3 +14,26 @@ Here's a list of viewers you can use in this case:
 * **An Android simulator** like Genymotion even though the simulator browser might have a different behavior than the final webview in the Teach on Mars app.
 * **Our web activity simulator** which allows you to choose a screen resolution, but will also be useful in the next part of your testing. (see our [Github home](https://github.com/TeachonMars/WebActivity) for more details)
 
+## Test the data tracking
+Okay, you're pretty sure your content looks good. But you still need to check that it send the right data to the Mission Center.
+* The best way to do that during the development phase is to use the **web activity simulator** as it will show you every session data that shall be sent to the Mission Center.
+
+For more information about tracking data, read this.
+
+## Test multilingual content
+First, you will need to read, if you haven't already, the article about [multilingual web content](https://github.com/TeachonMars/WebActivity/wiki/Multilingual-web-content-in-Teach-on-Mars).
+
+If you need to simulate the variable _CONTENT_LANGUAGE_, the best way to do so is using the **web activity simulator**.
+
+# After the development phase
+Now that the content looks good and supposedly sends the right data, let's test it in a real environment. You will want to test the content directly in the client's environment. It allows you to view the content in the final context, then you may check things related to the client's configuration like:
+* Colors matching between the content and the application
+* The multilingual part with the right language list and codes.
+In order to smooth the iterative process of publishing a new version of the content and checking it in the app, you can ask your client for a Mission Center access. Don't worry, it is possible to have a restricted access and that's what we will see in this section.
+
+## Required Mission Center access to test web content
+
+## Test the content UI
+
+
+## Test the data tracking
