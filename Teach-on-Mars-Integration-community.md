@@ -15,5 +15,8 @@ The Teach on Mars Integration community is a slack workspace where Teach on Mars
 When you join the community, please take a few minutes to introduction yourself in the _#presentations_ channel. You don't have to tell everything about your company if you don't want to, but rather how you are related to the Teach on Mars technology and what you are mostly working on.
 It will help the administrators invite you to themed channels like _#web-activities_ or _#ws-api_.
 
+### No client talk
+Even though every matter you run into is logically related to a client project, 
+
 ## How to join
 You can join the community by clicking **[here]**.(https://join.slack.com/t/teachonmars/shared_invite/enQtOTEzMzEzMDYwNjg4LTUyOTllMjI2MTAxYWY2ZjJkOGY3Y2JlMTZjZTEyYTg2Y2Y1MGY1YzcxNGU0ODljMzlkYzc4NGRhZmM2YjAzMzk). 
