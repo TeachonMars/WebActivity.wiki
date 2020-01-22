@@ -27,16 +27,16 @@ Think ahead about your content before you start developing
 
 # 2. Development
 ## Choose the right technology
-Read more about What technology should I use to create a Web activity?
+Read more about [What technology should I use to create a Web activity?](https://github.com/TeachonMars/WebActivity/wiki/Choose-the-right-technology-for-a-Teach-on-Mars-Web-activity)?
 
 ## Apply
 Actually start developing
 * How to use the simulator
 * how to handle tracking properly
-* How to test during the development phase
+* [How to test during the development phase](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity)
 
 # 3. Validation
 Making sure the content works well
 
-* Test the content interface
-* Test the data tracking
+* [Test the content interface](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity)
+* [Test the data tracking](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity)
