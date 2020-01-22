@@ -49,3 +49,6 @@ _Roles_
 Before testing the content in the app, you need to create a training course and add a web activity. If you've never done this, feel free to read the following article in our [Help Center](https://support.teachonmars.com/hc/en-us/articles/360000266306-How-to-integrate-a-web-activity-).
 
 ## Test the data tracking
+Before you start browsing the content to check any tracked data, you need to make sure the training course in which the web activity is contained is **_Published_**. A Test version might be enough to check the UI, but if the training course is not published, no data will be sent to the Mission Center.
+
+Once you have published the training course, you can browse and use the content so that data is sent to the Mission Center. Then you can go to the training course statistics in the Mission Center and export the data per activity. You will be able to check if the data looks accurate.
