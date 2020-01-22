@@ -34,6 +34,7 @@ In order to smooth the iterative process of publishing a new version of the cont
 
 ## Required Mission Center access to test web content
 Teach on Mars clients will be able to give you access to their Mission Center without having to worry about mistakes your might do. Here's how your admin account should be configured:
+
 _Access to the app_
 * One learner account
 * Should be content reviewer
