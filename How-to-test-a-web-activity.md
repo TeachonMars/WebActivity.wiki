@@ -37,8 +37,10 @@ Teach on Mars clients will be able to give you access to their Mission Center wi
 _Access to the app_
 * One learner account
 * Should be content reviewer
+
 _Access to the catalog_
 * One category dedicated to the partner
+
 _Roles_
 * Can manage the catalog (both training courses and categories)
 * Can create training courses
