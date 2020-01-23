@@ -31,8 +31,8 @@ Read more about [What technology should I use to create a Web activity?](https:/
 
 ## Apply
 Actually start developing
-* How to use the simulator
-* how to handle tracking properly
+* [How to use the simulator](https://github.com/TeachonMars/WebActivity)
+* [How to handle tracking properly](https://github.com/TeachonMars/WebActivity/wiki/How-to-handle-time-and-data-tracking)
 * [How to test during the development phase](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity)
 
 # 3. Validation
