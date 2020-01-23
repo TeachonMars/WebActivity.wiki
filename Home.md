@@ -15,15 +15,15 @@ Useful links and guides
 ## Questions to the client
 What is important to know before I start developing the content.
 * [Does the content need to be translated?](https://github.com/TeachonMars/WebActivity/wiki/Multilingual-web-content-in-Teach-on-Mars)
-* [Are there videos in the content](https://github.com/TeachonMars/WebActivity/wiki/Dealing-with-media-assets-and-external-services)?
-* [What data need to be tracked](https://github.com/TeachonMars/WebActivity/wiki/How-to-handle-time-and-data-tracking)?
-* [Does the state of the content should be recovered at the next launch](https://github.com/TeachonMars/WebActivity/wiki/How-to-handle-time-and-data-tracking)?
+* [Are there videos in the content?](https://github.com/TeachonMars/WebActivity/wiki/Dealing-with-media-assets-and-external-services)
+* [What data need to be tracked?](https://github.com/TeachonMars/WebActivity/wiki/How-to-handle-time-and-data-tracking)
+* [Does the state of the content should be recovered at the next launch?](https://github.com/TeachonMars/WebActivity/wiki/How-to-handle-time-and-data-tracking)
 
 ## Content design
 Think ahead about your content before you start developing
 * [Think responsive](https://github.com/TeachonMars/WebActivity/wiki/Choose-the-right-technology-for-a-Teach-on-Mars-Web-activity). 
 * [Design the navigation](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity)
-* Think about offline usage
+* [Think about offline usage](https://github.com/TeachonMars/WebActivity/wiki/Dealing-with-media-assets-and-external-services)
 
 # 2. Development
 ## Choose the right technology
