@@ -96,8 +96,17 @@ The success goes hand in hand with the score but it shows whether the learner ha
 #### Data type
 The success value is a boolean (true or false).
 
-#### Reduced value
+#### Reduce method
 In the export by activity, the success value will be `true` if there was at least one session with `success=true`.
+
+### Points and ranking
+Points are given to learners as incentive through the ranking that is fed by those points.
+
+#### Data type
+Points value should be a positive integer. There is no limit to how many points your can put in a session, but it's better if it's consistent with points given by standard Teach on Mars activities.
+
+#### Reduce method
+In the export by activity, points values is the sum of all points gathered in all sessions.
 
 
 ***
