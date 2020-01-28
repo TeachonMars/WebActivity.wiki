@@ -57,10 +57,15 @@ Every time the `send()` method is called, a new session is sent to the Mission C
 
 ## Details on data
 ### Time tracking
-
+#### Data type
 The `time` value represents the time spent by the learner on the content in the session as `seconds`. This value is an `integer`.
 
-The `time` spent on 
+#### Reduce method
+In the export by activity, the `time` spent value will be the _sum_ of all the values gathered in the sessions.
+
+#### Special behavior
+If the value is not set in a session, the device will automatically fill the `time` value by counting the amount of seconds between the `init()` and the `send()` calls.
+
 
 
 ***
