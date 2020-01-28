@@ -12,7 +12,7 @@ A session contains these kind of values:
         "points": 210
     }
 
-It is stored in the Mission Center and, for each activity, each value is grouped and reduced to give the data that you can see in the _export by activity_. For example:
+It is stored in the Mission Center and, for each activity, each value is grouped and reduced* to give the data that you can see in the _export by activity_. For example:
 
     {
         "time": 453,
@@ -53,3 +53,11 @@ Sending a session using the ToM JS library is pretty simple:
     // Eventually send the session to the device
     ToM.data.send();
     
+Every time the `send()` method is called, a new session is sent to the Mission Center. The `init()` method resets the data and prepares a new session.
+
+## Details on data
+### Time tracking
+
+The `time` value represents the time spent by the learner on the content in the session as `seconds`. This value is an `integer`.
+
+The `time` spent on 
