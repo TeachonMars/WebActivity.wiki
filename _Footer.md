@@ -1,1 +1,0 @@
-*reduced value: reduction is a way to aggregate a set of values and obtain a single value using, for example, a `sum`, a `max` function, etc.
