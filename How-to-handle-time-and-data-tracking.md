@@ -63,8 +63,14 @@ The `time` value represents the time spent by the learner on the content in the 
 #### Reduce method
 In the export by activity, the `time` spent value will be the _sum_ of all the values gathered in the sessions.
 
-#### Special behavior
+#### Special behaviors
+##### Time not set in session
 If the value is not set in a session, the device will automatically fill the `time` value by counting the amount of seconds between the `init()` and the `send()` calls.
+
+##### Mobile app wake time cap
+In the mobile apps, a web content can be left running when the app is put to background, or when the user receives a call. If that happens, the app evaluates the maximum time during which the web content was opened, and will limit the time sent in the session according to that maximum.
+
+### Using progress
 
 
 
