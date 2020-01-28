@@ -1,6 +1,7 @@
 The Mission Center gets tracking from the web contents by gathering bits of data called _sessions_. In this article, we'll see how this works.
 
 ## How sessions work
+### The session data
 A session contains these kind of values:
 
     {
@@ -34,3 +35,21 @@ These sessions gathered for a learner on a single activity will give the followi
     points: 479 (points is reduced as a sum)
     launches: 3 (which is the count of sessions)
 
+### How to send a session
+Sending a session using the ToM JS library is pretty simple:
+
+    // Initiate the session
+    ToM.data.init();
+
+    // Set the time values (which is in seconds)
+    ToM.data.set("time", 453);
+
+    // Set the progress value
+    ToM.data.set("progress", 100);
+
+    // Set the points
+    ToM.data.set("points", 210);
+
+    // Eventually send the session to the device
+    ToM.data.send();
+    
