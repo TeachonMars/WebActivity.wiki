@@ -61,3 +61,6 @@ Every time the `send()` method is called, a new session is sent to the Mission C
 The `time` value represents the time spent by the learner on the content in the session as `seconds`. This value is an `integer`.
 
 The `time` spent on 
+
+
+    *reduced value: reduction is a way to aggregate a set of values and obtain a single value using, for example, a `sum`, a `max` function, etc.
