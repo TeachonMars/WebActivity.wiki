@@ -11,6 +11,8 @@ In the mobile version, a SCORM content will always be displayed full screen, wit
 
 When the user hits this control the SCORM function _Terminate()_ should be called. As a result, the current session will be closed and sent to the Mission Center, and the content will be closed.
 
+If you cannot make changes to your SCORM content, try this [tutorial](https://github.com/TeachonMars/WebActivity/wiki/How-to-activate-the-nav-bar-for-a-SCORM-content).
+
 ### Using TOM JS Library
 
 If the content uses the TOM JS Library (TJL), the JS function to use to close it is _ToM.utils.close()_. The Mission Center will actually try to detect if this function is called in the content. If so, the content will be displayed full screen (with no navigation bar). Otherwise, the navigation bar will be displayed, which allow the user to close the content.
