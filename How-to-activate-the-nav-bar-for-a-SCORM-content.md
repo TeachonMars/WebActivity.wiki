@@ -21,17 +21,18 @@ Then the startup file is what's next to `href` (here `scorm/index_lms.html`)
 ### Step 2 - Create a new startup file
 1. Create a `index.htm` at the root of the webcontent which contains the following code
 
-        &lt;!DOCTYPE html&gt;
-        &lt;html&gt;
-        &lt;head&gt;
-            &lt;title&gt;&lt;/title&gt;
-        &lt;/head&gt;
-        &lt;body&gt;
-        &lt;script type="text/javascript"&gt;
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title></title>
+        </head>
+        <body>
+        <script type="text/javascript">
             window.location.href = "scorm/index_lms.html";
-        &lt;/script&gt;
-        &lt;/body&gt;
-        &lt;/html&gt;
+        </script>
+        </body>
+        </html>
+
 
 2. Replace `scorm/index_lms.html` with the startup file you found at step one.
 3. Save this file
