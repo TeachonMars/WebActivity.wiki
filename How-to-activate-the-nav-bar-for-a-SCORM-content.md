@@ -10,7 +10,7 @@ When the content is launched, a certain file is displayed in the webview. You ne
 1. Open the _imsmanifest.xml_ file in a text editor
 2. Find the SCO resource statement, which looks like that
 
-    \<resource identifier="resource.5e5f3787-7357-4bed-b5ae-cabf5f4ffa8c" type="webcontent" href="scorm/index_lms.html" adlcp:scormtype="sco">
+    `<resource identifier="resource.5e5f3787-7357-4bed-b5ae-cabf5f4ffa8c" type="webcontent" href="scorm/index_lms.html" adlcp:scormtype="sco">`
 
 Make sure that the statement you're looking at has those characteristics:
 * it starts with `<resource`
