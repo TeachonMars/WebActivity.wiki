@@ -19,4 +19,4 @@ It will help the administrators invite you to themed channels like _#web-activit
 Even though every matter you run into is logically related to a client project, the community chat is not the place to discuss client topics.
 
 ## How to join
-You can join the community by clicking **[here](https://join.slack.com/t/integration-on-mars/shared_invite/enQtNTc1NTQxODA3NTcwLTNiM2E3N2FhYjkzY2VjMmExYjRhOTkyNDhhZjNmNzQ5MzRiMzkwYzU5OWY3NjgxNmI3OWNlNjcyYjg1YWRjZmI)**. 
+You can join the community by clicking **[here](https://join.slack.com/t/integration-on-mars/shared_invite/enQtNTc1NTQxODA3NTcwLTFkY2FmMGU3NTEzZTU1NTI2NWIwN2M5MGNiZjUxZTkwM2I4MDZkNzZkNzM4MjMzMWQ1ZGUwZDRhZjAzNDRjMDE)**. 
