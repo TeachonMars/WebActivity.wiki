@@ -63,11 +63,14 @@ var selectedLanguage = API.GetValue("cmi.learner_preference.language");
 #### How to obtain the available language codes
 
 First important thing: all languages are not activated by default in all training course, so, make sure they are in the content authoring screen of the training course.
+
 ![Authoring translations menu](https://github.com/TeachonMars/WebActivity/raw/master/doc/authoring-languages.png)
 
 _NB: you will need to fill in titles for all modules and activities in all languages before publishing the training course._
 
+
 Once the training course is published, you will be able to choose the language of the training course in the settings menu.
+
 ![Authoring translations menu](https://github.com/TeachonMars/WebActivity/raw/master/doc/training-language.png)
 
 The chosen language code will be returned when calling ```ToM.env.get("CONTENT_LANGUAGE")``` so you will be able to catch the possible values.
