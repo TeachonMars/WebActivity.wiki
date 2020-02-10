@@ -4,7 +4,25 @@ Thinglink is a great tool to creating interactive content using images or videos
 
 * **The Thinglink integration in Teach on Mars requires an internet connection**. If you wish to have offline access to the content, you need to do it through the Thinglink mobile (or desktop) application (more information [here](https://support.thinglink.com/hc/en-us/articles/360036616214-Offline-viewing))
 
+* You will need a paid account to Thinglink in order to be able to make your content [visible](https://support.thinglink.com/hc/en-us/articles/360022900133-Visibility-Settings) to your audience. More info [here](https://support.thinglink.com/hc/en-us/articles/360024750573-Pricing-Plans).
+
 * **For now, the data sent by the content is minimal**. Thinglink does not communicate directly with the app and the Mission Center. The time spent in the content will be tracked, and the content will be set to _completed_ when the user closes it, even if he did not reach the end.
 
+
 ## Create your own thinglink web activity
+### Step 1: Create our content in Thinglink
+
+Thinglink is a pretty intuitive tool but if here is a link to their [help center](https://support.thinglink.com/hc/en-us/categories/360001594014-Creating-Publishing-ThingLinks) just in case.
+
+### Step 2: Publish your content
+
+First, you need to select the right settings from the _settings_ menu
+
+![](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/tuto-thinglink/thinglink-settings-menu.png)
+
+Select _Unlisted_ as shown below
+
+![](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/tuto-thinglink/thinglink-settings-visibility.png)
+
+
 
