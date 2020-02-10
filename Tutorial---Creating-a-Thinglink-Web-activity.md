@@ -8,6 +8,7 @@ Thinglink is a great tool to creating interactive content using images or videos
 
 * **For now, the data sent by the content is minimal**. Thinglink does not communicate directly with the app and the Mission Center. The time spent in the content will be tracked, and the content will be set to _completed_ when the user closes it, even if he did not reach the end.
 
+* The integration only works properly with _Interactive images_ and _Interactive videos_. _Interactive 360 images_ and _Interactive 360 videos_ are not supported yet.
 
 ## Create your own thinglink web activity
 ### Step 1: Create our content in Thinglink
@@ -47,6 +48,7 @@ Edit the file `data/data.js` and replace the URL in this file with yours (from s
 
 When you're done, archive the files again in a new ZIP file. And that's that!
 
+NB: Maybe you have noticed that there are two example (one image, and one video) in the repository, but the archives are actually identical, you just need to copy the URL for your video or your image.
 
 
 You can now upload your archive to the Mission Center in a Web Activity.
