@@ -24,5 +24,16 @@ Select _Unlisted_ as shown below
 
 ![](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/tuto-thinglink/thinglink-settings-visibility.png)
 
+Then open the _PUBLISH_ menu
 
+![](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/tuto-thinglink/thinglink-publish-menu.png)
 
+And copy the URL of the embed code (selected in the screenshot below)
+
+![](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/tuto-thinglink/thinglink-publish-embed.png)
+
+This URL will be useful in the next step. Keep it safe somewhere.
+
+### Step 3: Create the web activity
+
+Download the example archive from [here](https://github.com/TeachonMars/WebActivity/raw/master/examples/thinglink-image.zip).
