@@ -36,4 +36,17 @@ This URL will be useful in the next step. Keep it safe somewhere.
 
 ### Step 3: Create the web activity
 
-Download the example archive from [here](https://github.com/TeachonMars/WebActivity/raw/master/examples/thinglink-image.zip).
+Download the example archive from [here](https://github.com/TeachonMars/WebActivity/raw/master/examples/thinglink-image.zip) and open it.
+
+Edit the file `data/data.js` and replace the URL in this file with yours (from step 2):
+
+    window.TL = {
+        url: "https://www.thinglink.com/card/1283397773818855427"
+    };
+
+
+When you're done, archive the files again in a new ZIP file. And that's that!
+
+
+
+You can now upload your archive to the Mission Center in a Web Activity.
