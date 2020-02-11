@@ -42,9 +42,11 @@ Download the example archive from [here](https://github.com/TeachonMars/WebActiv
 Edit the file `data/data.js` and replace the URL in this file with yours (from step 2):
 
     window.TL = {
-        url: "https://www.thinglink.com/card/1283397773818855427"
+        url: "https://www.thinglink.com/card/1283397773818855427",
+        points: 0
     };
 
+You can also define an amount of points that the learner will earn when launching this activity for the first time. Just enter an integer like `100` instead of `0` in the `points` property.
 
 When you're done, archive the files again in a new ZIP file. And that's that!
 
