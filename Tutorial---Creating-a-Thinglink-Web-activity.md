@@ -11,7 +11,7 @@ Thinglink is a great tool to creating interactive content using images or videos
 * The integration only works properly with _Interactive images_ and _Interactive videos_. _Interactive 360 images_ and _Interactive 360 videos_ are not supported yet.
 
 ## Create your own thinglink web activity
-### Step 1: Create our content in Thinglink
+### Step 1: Create your content in Thinglink
 
 Thinglink is a pretty intuitive tool but if here is a link to their [help center](https://support.thinglink.com/hc/en-us/categories/360001594014-Creating-Publishing-ThingLinks) just in case.
 
