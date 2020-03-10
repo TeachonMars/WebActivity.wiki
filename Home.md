@@ -21,7 +21,7 @@ What is important to know before I start developing the content.
 
 ## Content design
 Think ahead about your content before you start developing
-* [Think responsive](https://github.com/TeachonMars/WebActivity/wiki/Choose-the-right-technology-for-a-Teach-on-Mars-Web-activity). 
+* [Think responsive](https://github.com/TeachonMars/WebActivity/wiki/Choose-the-right-technology-for-a-Teach-on-Mars-Web-activity) 
 * [Design the navigation](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity)
 * [Think about offline usage](https://github.com/TeachonMars/WebActivity/wiki/Dealing-with-media-assets-and-external-services)
 
