@@ -16,5 +16,15 @@ This is how a web activity is displayed in the webapp.
 
 The size of the iframe is `1024 x 600`.
 
+### Mobile display
+
+Mobile devices screens come in various sizes. And from one year to the next, new screen sizes may appear on the market. Between blogs that reference those sizes and simulators provided with mobile development IDE, you should be able to test you content against multiple screen sizes.
+
+A couple of things are worth mentioning though:
+
+* on every mobile device, the content is displayed full screen, unless [you choose to have a navigation bar](https://github.com/TeachonMars/WebActivity/wiki/Closing-a-Web-activity).
+* on iPhone X (and more recent ones), the web view allows the content to spread outside the _safe area_ (more details coming soon).
+* landscape screen orientation is allowed. By default, the webview will adapt to the screen orientation but it can be controlled using Javascript or `<meta>` tags in the html `<head>`.
+
 
 
