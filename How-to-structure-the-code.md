@@ -29,8 +29,36 @@ The content is entirely embedded in the mobile app and the content is displayed 
 
 ## Initiate the data tracking API
 
+### Discovery algorithm 
+
+In every single web content, there is a very important part that tries to detect using an algorithm the API through which the content will be able to send tracking data. In a standard LMS, the algorithm looks for the API in the `parent` window (if the content is displayed in an iframe) or in the `opener` window (if the content is displayed in a popup).
+
+In Teach on Mars, here's where your discovery algorithm should look for the API.
+
+#### For a SCORM 1.2 content
+
+The algorithme must look for the object `API`. But it will be at the different place depending on where the content is displayed.
+
+In the webapp, the `API` is in the `window.parent`, so most standard discovery algorithm should work.
+
+In the mobile app, the `API` is in the same `window`. Some SCORM contents exported from author tools will not detect it although they should.
+
+#### For a SCORM 2004 content
+
+It's exactly the same, but the object the algorithm is looking for is `API_1484_11`.
 
 
+#### For a content using the ToM JS Library
+
+In the mobile app, you have nothing to do, the object `ToM` is already available in the current `window`.
+
+In the webapp, you need to insert this line of code at the beginning of your JS script:
+
+    window.ToM = window.ToM || (window.top && window.top.ToM);
+
+### Initialization and closing events
+
+If you want to initialize the tracking API right when the content is opened, and send data when the content is closed, you need to include this piece of code (or something similar):
 
 
     window.addEventListener("load", function() {
