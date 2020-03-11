@@ -26,7 +26,7 @@ Think ahead about your content before you start developing
 * [Think about offline usage](https://github.com/TeachonMars/WebActivity/wiki/Dealing-with-media-assets-and-external-services)
 
 # 2. Development
-## Choose the right technology
+## [Choose the right technology](https://github.com/TeachonMars/WebActivity/wiki/How-to-structure-the-code)
 Read more about [What technology should I use to create a Web activity?](https://github.com/TeachonMars/WebActivity/wiki/Choose-the-right-technology-for-a-Teach-on-Mars-Web-activity)
 
 ## Apply
