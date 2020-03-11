@@ -14,7 +14,7 @@ This is how a web activity is displayed in the webapp.
 
 ![Web app web activity display](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/display/webapp-web-activity-display.png)
 
-1024 x 600
+The size of the iframe is `1024 x 600`.
 
 
 
