@@ -32,11 +32,11 @@ The content is entirely embedded in the mobile app and the content is displayed 
 
 
 
-  window.addEventListener("load", function() {
-      init();
-  })
-  
-  window.addEventListener("beforeunload", function() {
-      finish();
-  });
 
+    window.addEventListener("load", function() {
+        init();
+    })
+    
+    window.addEventListener("beforeunload", function() {
+        finish();
+    });
