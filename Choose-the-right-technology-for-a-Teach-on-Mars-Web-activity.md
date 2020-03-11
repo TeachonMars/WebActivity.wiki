@@ -8,4 +8,11 @@ And we will see how they affect the content design.
 
 ## Screen size
 
+### Webapp display
+
+![Web app web activity display](https://github.com/TeachonMars/WebActivity/raw/master/doc/wiki-assets/display/webapp-web-activity-display.png)
+
+1024 x 600
+
+
 
