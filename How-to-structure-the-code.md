@@ -33,7 +33,7 @@ The content is entirely embedded in the mobile app and the content is displayed 
 
 In every single web content, there is a very important part that tries to detect using an algorithm the API through which the content will be able to send tracking data. In a standard LMS, the algorithm looks for the API in the `parent` window (if the content is displayed in an iframe) or in the `opener` window (if the content is displayed in a popup).
 
-In Teach on Mars, here's where your discovery algorithm should look for the API.
+In Teach on Mars, here's where your discovery algorithm should look for the API. You can try our SCORM Discovery code sample in the examples directory of our [github](https://github.com/TeachonMars/WebActivity/) or download right now the [SCORM helper file](https://github.com/TeachonMars/WebActivity/raw/master/examples/scorm-discovery/ToMScormHelper.js).
 
 #### For a SCORM 1.2 content
 
@@ -55,6 +55,7 @@ In the mobile app, you have nothing to do, the object `ToM` is already available
 In the webapp, you need to insert this line of code at the beginning of your JS script:
 
     window.ToM = window.ToM || (window.top && window.top.ToM);
+
 
 ### Initialization and closing events
 
