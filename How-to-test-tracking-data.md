@@ -6,7 +6,7 @@ Let's say you have a SCORM content, whether it has been created from a SCORM aut
 * Learner access to the application
 
 # Testing step by step
-Let's assume that the content works well [interface-wise](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity). Now we're going to focus on the tracking data testing.
+Let's assume that the content works well [interface-wise](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity) and that it's already accessible in the app. Now we're going to focus on the tracking data testing.
 
 ## What to test
 The important data to test is:
@@ -16,7 +16,22 @@ The important data to test is:
 * success and score
 * points
 
-For each of these values, we're going to see how we can detect any wrong behavior.
+For each of these values, we're going to see how we can detect any wrong behavior, but first there's no harm in reading (again?) the [Web activity documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf), especially the sections **How to use sessions properly** and **SCORM implementation**.
 
 ### Time spent and launches
-_Soon_
+
+Quick reminder: Every time a session is sent to the Mission Center (using either the `ToM.data.send()` method or the `Terminate()` SCORM function), a new _launch_ is counted and the session time is added to the cumulated time on the activity.
+
+First you need to know how and when the content is supposed to send a session to the Mission Center. Usually, the session is initiated when the content is opened, and the session is sent when the content is closed. So let's assume the content works this way.
+
+1. Launch the activity
+2. Browse the content for a while (a few seconds, let's say 10 seconds)
+3. Close the content
+
+Now, what we expect in the Mission Center should be:
+* Time spent: 10
+* Launches: 1
+Because that's _one session_ of _10 seconds_ spent in the content.
+
+**How can we check that?**
+
