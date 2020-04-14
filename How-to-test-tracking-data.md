@@ -24,6 +24,8 @@ Quick reminder: Every time a session is sent to the Mission Center (using either
 
 First you need to know how and when the content is supposed to send a session to the Mission Center. Usually, the session is initiated when the content is opened, and the session is sent when the content is closed. So let's assume the content works this way.
 
+**Test Scenario**
+
 1. Launch the activity
 2. Browse the content for a while (a few seconds, let's say 10 seconds)
 3. Close the content
@@ -31,7 +33,19 @@ First you need to know how and when the content is supposed to send a session to
 Now, what we expect in the Mission Center should be:
 * Time spent: 10
 * Launches: 1
+
 Because that's _one session_ of _10 seconds_ spent in the content.
 
 **How can we check that?**
 
+The best way to check this information in the Mission Center is through the **export by activity**. Find the row relating to the activity you are testing and the learner account which you are testing with.
+
+* What does the column _Time (sec)_ say?
+* What does the column _# launches_ say?
+
+**Troubleshooting**
+
+**There are more launches than expected**: the content has sent more sessions than expected. If it's a SCORM content, you can check this using [SCORM Cloud](https://cloud.scorm.com/), or either way, in the [simulator](https://github.com/TeachonMars/WebActivity). If the content behaves correctly during those tests, there might be an issue with the Teach on Mars platform, please contact our support team. If not, then the content probably calls multiple `ToM.data.send()` or `Terminate()`, it needs to be fixed.
+
+
+**The time value is way greater than expected**: 
