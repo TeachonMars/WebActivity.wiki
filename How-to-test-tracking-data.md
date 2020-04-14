@@ -46,13 +46,17 @@ The best way to check this information in the Mission Center is through the **ex
 **Troubleshooting**
 
 **There are no launches registered** or 
-**The time spent is 0**: the content hasn't sent any session. It could be because:
+**the time spent is 0**: the content hasn't sent any session. It could be because:
 * the phone has no Internet access and could not send the session to the Mission Center
 * the content doesn't call `ToM.data.send()` or `Terminate()`
 
 In this case, a fix on the content is necessary.
 
-**There are more launches than expected**: the content has sent more sessions than expected. If it's a SCORM content, you can check this using [SCORM Cloud](https://cloud.scorm.com/), or either way, in the [simulator](https://github.com/TeachonMars/WebActivity). If the content behaves correctly during those tests, there might be an issue with the Teach on Mars platform, please contact our support team. If not, then the content probably calls multiple `ToM.data.send()` or `Terminate()`, it needs to be fixed.
+**There are more launches than expected** and 
+**the time spent is way too high**: the content has sent more sessions than expected. If it's a SCORM content, you can check this using [SCORM Cloud](https://cloud.scorm.com/), or either way, in the [simulator](https://github.com/TeachonMars/WebActivity). If the content behaves correctly during those tests, there might be an issue with the Teach on Mars platform, please contact our support team. If not, then the content probably calls multiple `ToM.data.send()` or `Terminate()`, it needs to be fixed.
 
 
-**The time value is way greater than expected**: 
+**The time value is way greater than expected** but 
+**The number of launches is right**: If this happens, then the content must be sending one session containing an incorrect time value. Maybe the content is sending time in milliseconds instead of seconds, or the way the time is computed is incorrect.
+
+Reminder: the time should be the number of seconds spent in the content.
