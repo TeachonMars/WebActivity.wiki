@@ -45,6 +45,13 @@ The best way to check this information in the Mission Center is through the **ex
 
 **Troubleshooting**
 
+**There are no launches registered** or 
+**The time spent is 0**: the content hasn't sent any session. It could be because:
+* the phone has no Internet access and could not send the session to the Mission Center
+* the content doesn't call `ToM.data.send()` or `Terminate()`
+
+In this case, a fix on the content is necessary.
+
 **There are more launches than expected**: the content has sent more sessions than expected. If it's a SCORM content, you can check this using [SCORM Cloud](https://cloud.scorm.com/), or either way, in the [simulator](https://github.com/TeachonMars/WebActivity). If the content behaves correctly during those tests, there might be an issue with the Teach on Mars platform, please contact our support team. If not, then the content probably calls multiple `ToM.data.send()` or `Terminate()`, it needs to be fixed.
 
 
