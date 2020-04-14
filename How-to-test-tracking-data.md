@@ -6,4 +6,17 @@ Let's say you have a SCORM content, whether it has been created from a SCORM aut
 * Learner access to the application
 
 # Testing step by step
+Let's assume that the content works well [interface-wise](https://github.com/TeachonMars/WebActivity/wiki/How-to-test-a-web-activity). Now we're going to focus on the tracking data testing.
+
+## What to test
+The important data to test is:
+* time spent
+* launches (or attempts)
+* progress
+* success and score
+* points
+
+For each of these values, we're going to see how we can detect any wrong behavior.
+
+### Time spent and launches
 _Soon_
