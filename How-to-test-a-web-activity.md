@@ -18,7 +18,7 @@ Here's a list of viewers you can use in this case:
 Okay, you're pretty sure your content looks good. But you still need to check that it send the right data to the Mission Center.
 * The best way to do that during the development phase is to use the **web activity simulator** as it will show you every session data that shall be sent to the Mission Center.
 
-For more information about tracking data, read this.
+For more information about tracking data, [read this](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf).
 
 ## Test multilingual content
 First, you will need to read, if you haven't already, the article about [multilingual web content](https://github.com/TeachonMars/WebActivity/wiki/Multilingual-web-content-in-Teach-on-Mars).
