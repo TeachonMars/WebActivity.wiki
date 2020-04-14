@@ -40,8 +40,8 @@ Because that's _one session_ of _10 seconds_ spent in the content.
 
 The best way to check this information in the Mission Center is through the **export by activity**. Find the row relating to the activity you are testing and the learner account which you are testing with.
 
-* What does the column _Time (sec)_ say?
-* What does the column _# launches_ say?
+* What does the column `Time (sec)` say?
+* What does the column `# launches` say?
 
 **Troubleshooting**
 
