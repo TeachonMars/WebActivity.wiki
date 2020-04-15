@@ -80,4 +80,38 @@ NB: ONLY if your content is supposed to track progress measure (progress between
 Export the data of the training course by activity and check the line corresponding to the activity and the learner account you're testing with. 
 * In the _progress_ column you should see: 10
 
-### Trouble shooting
+### Troubleshooting
+
+**There are no launches registered** or 
+**the time spent is 0**: the content hasn't sent any session. It could be because:
+* the phone has no Internet access and could not send the session to the Mission Center
+* the content doesn't call `ToM.data.send()` or `Terminate()`
+
+
+**The progress column doesn't show the right value**: Is it far from what you expected ? Could it be a misinterpretation of what the content is supposed to do?
+
+Or maybe there is an issue with how the content is computing the progress measure.
+
+
+### Test scenario: completion
+
+* Launch the content
+* Do it all the way through
+* Leave the content
+
+### Check the data
+Export the data of the training course by activity and check the line corresponding to the activity and the learner account you're testing with. 
+* In the _progress_ column you should see: 100
+
+### Troubleshooting
+
+**There are no launches registered** or 
+**the time spent is 0**: the content hasn't sent any session. It could be because:
+* the phone has no Internet access and could not send the session to the Mission Center
+* the content doesn't call `ToM.data.send()` or `Terminate()`
+
+
+**The progress column doesn't show the right value** but
+**the launch is registered**: You should check how the content is recording the completion. Does it your SCORM's _ lesson_status_ or _completion_status_? If so, you should check your content in [SCORM Cloud](https://cloud.scorm.com/). Is it using the Teach on Mars JS Library ? if so, please refer to the [Web activity documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf).
+
+
