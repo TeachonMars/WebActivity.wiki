@@ -18,13 +18,13 @@ The important data to test is:
 
 For each of these values, we're going to see how we can detect any wrong behavior, but first there's no harm in reading (again?) the [Web activity documentation](https://github.com/TeachonMars/WebActivity/raw/master/doc/ToM%20Web%20Activity%20documentation.pdf), especially the sections **How to use sessions properly** and **SCORM implementation**.
 
-### Time spent and launches
+## Test Time spent and launches
 
 Quick reminder: Every time a session is sent to the Mission Center (using either the `ToM.data.send()` method or the `Terminate()` SCORM function), a new _launch_ is counted and the session time is added to the cumulated time on the activity.
 
 First you need to know how and when the content is supposed to send a session to the Mission Center. Usually, the session is initiated when the content is opened, and the session is sent when the content is closed. So let's assume the content works this way.
 
-**Test Scenario**
+### Test Scenario
 
 1. Launch the activity
 2. Browse the content for a while (a few seconds, let's say 10 seconds)
@@ -36,14 +36,14 @@ Now, what we expect in the Mission Center should be:
 
 Because that's _one session_ of _10 seconds_ spent in the content.
 
-**How can we check that?**
+### How can we check that?
 
 The best way to check this information in the Mission Center is through the **export by activity**. Find the row relating to the activity you are testing and the learner account which you are testing with.
 
 * What does the column `Time (sec)` say?
 * What does the column `# launches` say?
 
-**Troubleshooting**
+### Troubleshooting
 
 **There are no launches registered** or 
 **the time spent is 0**: the content hasn't sent any session. It could be because:
