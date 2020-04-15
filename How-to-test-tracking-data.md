@@ -74,3 +74,10 @@ NB: ONLY if your content is supposed to track progress measure (progress between
 
 * Launch the content
 * Browse it up to a point where the content is supposed to send a know progress measure (let's say 10%)
+* Leave the content
+
+### Check the data
+Export the data of the training course by activity and check the line corresponding to the activity and the learner account you're testing with. 
+* In the _progress_ column you should see: 10
+
+### Trouble shooting
