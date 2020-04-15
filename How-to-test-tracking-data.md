@@ -57,6 +57,20 @@ In this case, a fix on the content is necessary.
 
 
 **The time value is way greater than expected** but 
-**The number of launches is right**: If this happens, then the content must be sending one session containing an incorrect time value. Maybe the content is sending time in milliseconds instead of seconds, or the way the time is computed is incorrect.
+**the number of launches is right**: If this happens, then the content must be sending one session containing an incorrect time value. Maybe the content is sending time in milliseconds instead of seconds, or the way the time is computed is incorrect.
 
 Reminder: the time should be the number of seconds spent in the content.
+
+## Test the progress and completion
+
+First, a lexical reminder: when we talk about progress here, we refer to the progress measure through the course, it is a percentage. The completion, is whether the course has been completed by the learner or not. In Teach on Mars, the course is considered completed when the progress value reaches 100%. 
+
+NB: declaring a course as _completed_ in SCORM sets the progress to 100% in Teach on Mars.
+
+Before testing, you need to know what kind of progress measure and completion information the content is supposed to send.
+
+### Test scenario: intermediate progress
+NB: ONLY if your content is supposed to track progress measure (progress between 0 and 100%)
+
+* Launch the content
+* Browse it up to a point where the content is supposed to send a know progress measure (let's say 10%)
