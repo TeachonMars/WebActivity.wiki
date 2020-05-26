@@ -18,22 +18,15 @@ Every assets (image, video, JS or CSS file, etc.) should be imported in the cont
 
     <script type="text/javascript" src="/js/main.js"></script>
 
-But instead, use:
+But instead, use something like that:
 
     <script type="text/javascript" src="./js/main.js"></script>
 
 
-More to come...
+# Rules for remote assets
 
-// Local vs remote
+## Deal with internet connectivity
 
-// Local
--> Use relative paths (images, videos, CSS files, JS files) 
--> Be careful of the weight of the media (especially videos)
+If an asset is remote, it means it must be accessible through the Internet connection. But the Internet is not always accessible on a mobile phone. Which is why you need to make sure that content doesn't crash if said asset is not reachable.
 
-
-
-// Remote
--> Use URLs
--> consider the assets might not be accessible
--> Test with internet connection disabled
+To make sure that it is the case, you case test your content while disabling the internet connection of the mobile phone.
