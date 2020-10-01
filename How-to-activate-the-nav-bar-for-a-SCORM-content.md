@@ -28,13 +28,13 @@ Then the startup file is what's next to `href` (here `scorm/index_lms.html`)
         </head>
         <body>
         <script type="text/javascript">
-            window.location.href = "scorm/index_lms.html";
+            window.location.href = "./scorm/index_lms.html";
         </script>
         </body>
         </html>
 
 
-2. Replace `scorm/index_lms.html` with the startup file you found at step one.
+2. Replace `./scorm/index_lms.html` with the startup file you found at step one.
 3. Save this file
 
 ### Step 3 - Remove the Manifest
