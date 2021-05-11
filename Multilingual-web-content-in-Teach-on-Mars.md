@@ -59,6 +59,8 @@ var selectedLanguage = API.LMSGetValue("cmi.student_preference.language");
 var selectedLanguage = API.GetValue("cmi.learner_preference.language"); 
 
 ```
+NB: the two SCORM values actually return the language selected by the learner in his profile.
+
 
 #### How to obtain the available language codes
 
