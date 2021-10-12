@@ -83,6 +83,10 @@ If you already have a web content but its translations are other versions of thi
 
 The idea is to put all translations in separated folders and add an index.html file that will redirect the learner to the right translation according to the language he has chosen when downloading the training course.
 
+**Pros:** The translations are packed in one web activity, it's easy for the learner, and statistics are consolidated.
+
+**Cons:** These SCORM contents that are gathered into one will all contribute to the training course weight, which is **strictly** limited to 200MB. So if the contents you intend to use are big or if you have a lot of translations then may be this method is not right for you. You might want to create separate training courses (one for each language).
+
 **To create this package, follow these steps:**
 
 Let's say you have 2 web contents:
@@ -92,8 +96,8 @@ Let's say you have 2 web contents:
 _Be careful to use the right language code_
 
 1. In a new folder _MyContent_, create 2 folders _en_ and _fr_
-2. Put the english web content in the _en_ folder (uncompressed)
-3. Put the french web content in the _fr_ folder (uncompressed)
+2. Uncompress the english web content and put the files in the _en_ folder (the imsmanifest.xml file must be right under the _en_ folder)
+3. Do the same thing with the french web content in the _fr_ folder
 4. Download the [index.html](https://raw.githubusercontent.com/TeachonMars/WebActivity/master/examples/multi-lang/index.html) file (Right click + Download as) from the example in the GitHub repository
 5. Put the index.html file in the _MyContent_ folder
 6. Create a ZIP archive with the files and folders in _MyContent_
