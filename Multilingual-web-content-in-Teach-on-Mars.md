@@ -87,7 +87,7 @@ The idea is to put all translations in separated folders and add an index.html f
 
 **Cons:** These SCORM contents that are gathered into one will all contribute to the training course weight, which is **strictly** limited to 200MB. So if the contents you intend to use are big or if you have a lot of translations then may be this method is not right for you. You might want to create separate training courses (one for each language).
 
-**To create this package, follow these steps:**
+**To create this package, follow these steps carefully (this is a bit tricky):**
 
 Let's say you have 2 web contents:
 * One in English (language code: en)
@@ -97,9 +97,13 @@ _Be careful to use the right language code_
 
 1. In a new folder _MyContent_, create 2 folders _en_ and _fr_
 2. Uncompress the english web content and put the files in the _en_ folder (the imsmanifest.xml file must be right under the _en_ folder)
-3. Do the same thing with the french web content in the _fr_ folder
-4. Download the [index.html](https://raw.githubusercontent.com/TeachonMars/WebActivity/master/examples/multi-lang/index.html) file (Right click + Download as) from the example in the GitHub repository
-5. Put the index.html file in the _MyContent_ folder
+3. Open the _imsmanifest.xml_ with a text editor and find a line looks like `<resource identifier="..." type="webcontent" href="scorm/index_lms.html" adlcp:scormtype="sco">`
+4. Notice the `href="scorm/index_lms.html"` (the href filename might be something else in your case) and copy the `scorm/index_lms.html` (or whatever filename is between the quotes) somewhere safe.
+5. Do the same thing with the french web content in the _fr_ folder
+6. Download the [index.html](https://raw.githubusercontent.com/TeachonMars/WebActivity/master/examples/multi-lang/index.html) file (Right click + Download as) from the example in the GitHub repository
+7. Put the index.html file in the _MyContent_ folder
+8. Open the index.html file with a text editor.
+9. Replace the index.html on line 11 with the filename you have save at step 4. Save the index.html file.
 6. Create a ZIP archive with the files and folders in _MyContent_
 7. You're all set! You can upload your content to your Mission Center.
 
